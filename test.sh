@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+echo "FAIL: deliberate failure for the assignment"; exit 1
 # test.sh - runs app.sh and checks its exit code and output
 echo "===== Running tests ====="
 FAILED=0
