@@ -1,0 +1,2 @@
+# Python dependencies (cached by actions/cache, keyed on this file's hash)
+requests
